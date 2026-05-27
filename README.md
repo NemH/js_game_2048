@@ -1,4 +1,4 @@
-# JS 2048 Game | [DEMO GAME](https://nemh.github.io/js_2048_game/)
+# JS 2048 Game | [DEMO GAME](https://nemh.github.io/js_game_2048/)
 A browser-based 2048 game built with vanilla JavaScript, DOM manipulation, and event handling for an interactive experience.
 
 ## ⚙️ Technologies
